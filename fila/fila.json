@@ -919,14 +919,15 @@
     },
     {
       "id": "2026-12-02_20h_decor_2157360",
-      "horario": "2026-12-02T20:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-02_20h_decor_2157360.jpg",
       "tema": "decor",
       "titulo": "Mini vasos de geladeira",
       "model_id": "2157360",
       "link": "https://makerworld.com/en/models/2157360-mini-vase-fridge-magnets",
       "criador": "elikoll",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-02T20:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-03_09h_natal_833328",
@@ -937,7 +938,9 @@
       "model_id": "833328",
       "link": "https://makerworld.com/en/models/833328-collapsible-fidget-santa-hat-christmas-ornament",
       "criador": "romek142",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18111148961246838",
+      "publicado_em": "2026-12-03T08:25:54-03:00"
     },
     {
       "id": "2026-12-03_20h_literatura_1758562",
