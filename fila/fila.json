@@ -944,14 +944,15 @@
     },
     {
       "id": "2026-12-03_20h_literatura_1758562",
-      "horario": "2026-12-03T20:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-03_20h_literatura_1758562.jpg",
       "tema": "literatura",
       "titulo": "Janela gótica entre livros",
       "model_id": "1758562",
       "link": "https://makerworld.com/en/models/1758562-gothic-window-book-nook-stained-glass-storage",
       "criador": "kariprints3d",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-03T20:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-04_09h_decor_2617728",
