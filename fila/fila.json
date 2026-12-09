@@ -1108,14 +1108,15 @@
     },
     {
       "id": "2026-12-09_09h_natal_3515138",
-      "horario": "2026-12-09T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-09_09h_natal_3515138.jpg",
       "tema": "natal",
       "titulo": "Flocos de neve 3D",
       "model_id": "3515138",
       "link": "https://makerworld.com/en/models/3515138-3d-snowflake-ornaments-set-of-2-christmas-tree",
       "criador": "vaclav.klich",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-09T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-09_20h_literatura_2773601",
