@@ -1133,14 +1133,15 @@
     },
     {
       "id": "2026-12-10_09h_decor_3124053",
-      "horario": "2026-12-10T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-10_09h_decor_3124053.jpg",
       "tema": "decor",
       "titulo": "Prateleira ondulada",
       "model_id": "3124053",
       "link": "https://makerworld.com/en/models/3124053-wave-shelf-minimalist-two-tier-display-shelf",
       "criador": "cheban_svitlana",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-10T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-10_20h_natal_3616101",
