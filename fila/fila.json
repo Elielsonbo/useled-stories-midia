@@ -1158,14 +1158,15 @@
     },
     {
       "id": "2026-12-11_09h_luminarias_3074005",
-      "horario": "2026-12-11T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-11_09h_luminarias_3074005.jpg",
       "tema": "luminarias",
       "titulo": "Luminária japandi",
       "model_id": "3074005",
       "link": "https://makerworld.com/en/models/3074005-hikari-minimalist-japandi-table-lamp",
       "criador": "lightlab",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-11T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-11_20h_literatura_2640089",
@@ -1176,7 +1177,9 @@
       "model_id": "2640089",
       "link": "https://makerworld.com/en/models/2640089-book-page-holder-one-handed-book-opener",
       "criador": "yekta",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18114097802264055",
+      "publicado_em": "2026-12-11T18:52:43-03:00"
     },
     {
       "id": "2026-12-12_09h_natal_3464096",
