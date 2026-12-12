@@ -1183,14 +1183,15 @@
     },
     {
       "id": "2026-12-12_09h_natal_3464096",
-      "horario": "2026-12-12T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-12_09h_natal_3464096.jpg",
       "tema": "natal",
       "titulo": "Presépio moderno",
       "model_id": "3464096",
       "link": "https://makerworld.com/en/models/3464096-modern-nativity-scene-minimalist-holy-family",
       "criador": "Shades",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-12T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-12_20h_decor_3141230",
