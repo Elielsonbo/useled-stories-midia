@@ -1208,14 +1208,15 @@
     },
     {
       "id": "2026-12-13_09h_luminarias_2286884",
-      "horario": "2026-12-13T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-13_09h_luminarias_2286884.jpg",
       "tema": "luminarias",
       "titulo": "Luminária espiral",
       "model_id": "2286884",
       "link": "https://makerworld.com/en/models/2286884-organic-spiral-lamp-for-led-kit-001",
       "criador": "NasBros",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-13T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-13_20h_natal_3471303",
