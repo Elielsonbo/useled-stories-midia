@@ -37,7 +37,41 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # De 09 a 13/12/2026 o GitHub não entregou nenhum disparo entre 8h e 14h:
+  # os da manhã chegaram de madrugada (ignorados) e 5 stories das 9h viraram reserva.
+  # Agora um disparo que chega entre 0h e 8h espera até 8h05 e então publica.
+  # Um job dura no máximo 6h; se a espera passar de 5h30, ele dorme 5h30 e
+  # dispara o próprio workflow (workflow_dispatch chega na hora), que espera o resto.
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    outputs:
+      encadeado: ${{ steps.espera.outputs.encadeado }}
+    steps:
+      - name: Esperar a janela da manhã (disparo de madrugada)
+        id: espera
+        if: github.event.inputs.modo != 'teste' && github.event.inputs.forcar != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export TZ=America/Sao_Paulo
+          h=$((10#$(date +%H)))
+          if [ "$h" -ge 8 ]; then echo "dentro do horário, sem espera"; exit 0; fi
+          espera=$(( $(date -d "today 08:05" +%s) - $(date +%s) ))
+          max=19800
+          if [ "$espera" -gt "$max" ]; then
+            echo "esperando ${max}s e encadeando novo disparo"
+            sleep "$max"
+            gh workflow run publicar-story.yml --repo "$GITHUB_REPOSITORY" --ref main -f modo=publicar
+            echo "encadeado=1" >> "$GITHUB_OUTPUT"
+          else
+            echo "esperando ${espera}s até 8h05"
+            sleep "$espera"
+          fi
+
   publicar:
+    needs: esperar
+    if: needs.esperar.outputs.encadeado != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
