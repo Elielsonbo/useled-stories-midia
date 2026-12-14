@@ -1233,14 +1233,15 @@
     },
     {
       "id": "2026-12-14_09h_literatura_1122759",
-      "horario": "2026-12-14T09:00:00-03:00",
+      "horario": null,
       "url": "https://raw.githubusercontent.com/Elielsonbo/useled-stories-midia/stories/2026/12/2026-12-14_09h_literatura_1122759.jpg",
       "tema": "literatura",
       "titulo": "Apoio de livro ondulado",
       "model_id": "1122759",
       "link": "https://makerworld.com/en/models/1122759-waves-book-stand-rest-nook-holder-mark",
       "criador": "Ayach",
-      "status": "pendente"
+      "status": "pendente",
+      "nota": "horário 2026-12-14T09:00:00-03:00 perdido; virou reserva"
     },
     {
       "id": "2026-12-14_20h_natal_3399163",
@@ -1251,7 +1252,9 @@
       "model_id": "3399163",
       "link": "https://makerworld.com/en/models/3399163-christmas-tree-with-star-windows-led-tealight",
       "criador": "LetHimPrint",
-      "status": "pendente"
+      "status": "publicado",
+      "media_id": "18400266376162916",
+      "publicado_em": "2026-12-14T19:17:07-03:00"
     },
     {
       "id": "2026-12-15_09h_decor_2630667",
